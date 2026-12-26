@@ -134,3 +134,7 @@ CI fails if a test fails or a file is not formatted with Black.
 ## Disclaimer
 
 Personal project, not financial advice. Data comes from Yahoo Finance and can be incomplete or wrong.
+
+## License
+
+Released under the [MIT License](LICENSE).
